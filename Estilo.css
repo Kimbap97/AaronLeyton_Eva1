@@ -1,0 +1,51 @@
+/* Estilos a nivel general del cuerpo (body) */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Modifica el estilo de fuente */
+    background-color: #f0f4f8; /* Cambia el color de fondo */
+    color: #333333; /* Cambia el color del texto general */
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilos específicos para el ID de la cabecera */
+#cabecera-principal {
+    background-color: #1a365d;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Estilos para la clase contenedora */
+.contenedor-contenido {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+/* Modificación de tamaño de fuente para los títulos h2 dentro de las clases */
+.bloque-informativo h2 {
+    color: #2b6cb0;
+    font-size: 24px; /* Modifica el tamaño de fuente */
+}
+
+/* Ajustes para las imágenes */
+.bloque-informativo img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Estilos para el ID de enlaces */
+#enlaces-utiles a {
+    color: #e53e3e;
+    font-size: 18px; /* Modifica el tamaño de fuente del enlace */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#enlaces-utiles a:hover {
+    text-decoration: underline;
+}
